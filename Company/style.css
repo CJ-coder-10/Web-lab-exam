@@ -1,0 +1,116 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+.headerSection{
+    background-color: rgb(255, 166, 0);
+    border-bottom: 1px solid white;
+
+}
+.headerSection a{
+text-decoration: none;    
+}
+
+.headerSection nav{
+    width: 70px;
+    border-bottom: 2px solid white;
+    background-color: brown;
+    
+    
+}
+.heroSection{
+    height: 240px;
+    background-image: url("banner.png");
+    border-bottom: 1px solid white;
+    color: aliceblue;
+}
+.heroSection h2{
+    margin-left: 20px;
+    font-size: xx-large;
+}
+.heroSection h4{
+    margin-left: 100px;
+    font-size: x-large;
+}
+.serviceSection{
+    align-items: center;
+    border-bottom: 2px solid brown;
+}
+.serviceSection div{
+    height: 120px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.serviceSection h1{
+    margin-left: 80px;
+    text-align: center;
+}
+
+
+.div1{
+    margin-left: 80px;
+    padding-top: 30px;
+    width: 180px;
+    height: 50px;
+    background-color: brown;
+    border-radius: 40px;
+}
+
+.div1 h5{
+    text-align: center;
+    font-size: large;
+    margin-left: 30px;
+    padding:12px;
+}
+
+.div2{
+    margin-left: 80px;
+    text-align:center;
+    padding-top: 30px;
+    width: 180px;
+    height: 50px;
+    background-color: brown;
+    border-radius: 40px;
+}
+
+.div2 h5{
+    text-align: center;
+    font-size: large;
+    margin-left: 20px;
+    padding:12px;
+}
+
+.div3{
+    margin-left: 80px;
+    text-align:center;
+    padding-top: 30px;
+    width: 180px;
+    height: 50px;
+    background-color: brown;
+    border-radius: 40px;
+
+}
+
+.div3 h5{
+    text-align: center;
+    font-size: large;
+    margin-left: 30px;
+    padding:12px;
+}
+
+.contactSection{
+    background-color:rgb(255, 166, 0); ;
+    text-align: center;
+}
+
+@media serviceSection{
+div{
+    grid-template-columns: repeat(1,1fr);
+}
+}
+
